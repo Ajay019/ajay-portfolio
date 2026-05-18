@@ -21,7 +21,7 @@ export default function About() {
         <div className={styles.body}>
           <div className={styles.text}>
             I&apos;m a Software Engineer with 2+ years at{' '}
-            <a href="#">Kriyadocs</a>, building document automation,
+            <a href="https://kriyadocs.com" target="_blank" rel="noopener noreferrer">Kriyadocs</a>, building document automation,
             content processing systems, and internal tooling across the full stack.
             I work across React, Node.js, XML/XSLT pipelines, and Docker day-to-day.
             <br /><br />

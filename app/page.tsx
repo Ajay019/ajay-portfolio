@@ -19,9 +19,9 @@ export default function Page() {
 
   return (
     <>
-      <div className="cursor-dot" ref={dotRef} />
-      <div className="cursor-ring" ref={ringRef} />
-      <div className="spotlight" ref={spotlightRef} />
+      <div className="cursor-dot" ref={dotRef} aria-hidden="true" />
+      <div className="cursor-ring" ref={ringRef} aria-hidden="true" />
+      <div className="spotlight" ref={spotlightRef} aria-hidden="true" />
       <Nav />
       <main>
         <Hero />

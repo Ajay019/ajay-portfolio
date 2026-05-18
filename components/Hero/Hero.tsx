@@ -1,11 +1,11 @@
 'use client'
-import { useRef } from 'react'
+import React, { useRef } from 'react'
 import { useMagnetic } from '@/hooks/useMagnetic'
 import DecoCircle from '@/components/DecoCircle/DecoCircle'
 import styles from './Hero.module.css'
 
 export default function Hero() {
-  const ctaRef = useRef<HTMLDivElement>(null)
+  const ctaRef = useRef<HTMLAnchorElement>(null)
   useMagnetic(ctaRef)
 
   return (
@@ -23,10 +23,10 @@ export default function Hero() {
           React, Node.js, automation pipelines, and XML workflows.
           Passionate about scalable software and machine learning.
         </div>
-        <div ref={ctaRef} className={styles.cta} data-hoverable>View My Projects →</div>
+        <a ref={ctaRef as React.RefObject<HTMLAnchorElement>} href="#projects" className={styles.cta} data-hoverable>View My Projects →</a>
       </div>
 
-      <div className={styles.avatarWrap}>
+      <div className={styles.avatarWrap} aria-hidden="true">
         <div className={styles.avatarRing} />
         <div className={styles.avatar} data-hoverable>
           <div className={styles.avatarInner}>
