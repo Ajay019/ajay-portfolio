@@ -20,7 +20,7 @@ export function useTilt(): TiltResult {
   }, [])
 
   const onMouseLeave = useCallback(() => {
-    setStyle({ transition: 'transform 0.4s ease' })
+    setStyle({ transform: 'perspective(800px) rotateY(0deg) rotateX(0deg) scale(1)', transition: 'transform 0.4s ease' })
   }, [])
 
   return { style, onMouseMove, onMouseLeave }

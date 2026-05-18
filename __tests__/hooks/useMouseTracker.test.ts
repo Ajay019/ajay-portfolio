@@ -14,6 +14,18 @@ describe('useMouseTracker', () => {
     addSpy.mockRestore()
   })
 
+  it('attaches mouseover listener on mount', () => {
+    const addSpy = jest.spyOn(document, 'addEventListener')
+    const dotRef = { current: document.createElement('div') }
+    const ringRef = { current: document.createElement('div') }
+    const spotlightRef = { current: document.createElement('div') }
+
+    renderHook(() => useMouseTracker(dotRef, ringRef, spotlightRef))
+
+    expect(addSpy).toHaveBeenCalledWith('mouseover', expect.any(Function))
+    addSpy.mockRestore()
+  })
+
   it('removes mousemove listener on unmount', () => {
     const removeSpy = jest.spyOn(document, 'removeEventListener')
     const dotRef = { current: document.createElement('div') }

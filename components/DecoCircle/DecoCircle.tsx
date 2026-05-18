@@ -17,6 +17,7 @@ export default function DecoCircle({ variant, size, top, bottom, left, right, op
   return (
     <div
       data-deco-circle
+      aria-hidden="true"
       className={`${styles.base} ${styles[variant]}`}
       style={{
         width: `${size}px`,
