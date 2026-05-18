@@ -1,0 +1,94 @@
+/* components/Contact/Contact.module.css */
+.section {
+  display: flex;
+  border-top: 1px solid var(--navy-light);
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.label {
+  width: 220px;
+  flex-shrink: 0;
+  padding: 36px 32px 36px 64px;
+  position: relative;
+  z-index: 2;
+}
+
+.labelText {
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.labelLine {
+  width: 24px;
+  height: 1px;
+  background: var(--teal);
+  margin-top: 8px;
+}
+
+.content {
+  flex: 1;
+  padding: 36px 64px 36px 32px;
+  border-left: 1px solid var(--navy-light);
+  position: relative;
+  z-index: 2;
+}
+
+.body { display: flex; gap: 48px; align-items: center; }
+.left { flex: 1; }
+
+.title {
+  color: var(--white);
+  font-size: 40px;
+  font-weight: 900;
+  letter-spacing: -1px;
+  line-height: 1;
+}
+
+.desc {
+  color: var(--slate);
+  font-size: 13px;
+  max-width: 380px;
+  margin-top: 12px;
+  line-height: 1.8;
+}
+
+.right {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.btn {
+  border: 1px solid var(--teal);
+  color: var(--teal);
+  font-size: 12px;
+  padding: 13px 32px;
+  border-radius: 4px;
+  cursor: none;
+  transition: background 0.2s;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.btn:hover { background: rgba(100, 255, 218, 0.08); }
+
+.links { display: flex; flex-direction: column; gap: 6px; }
+
+.link {
+  color: var(--slate);
+  font-size: 11px;
+  font-family: monospace;
+  cursor: none;
+  transition: color 0.2s;
+  text-decoration: none;
+}
+
+.link:hover { color: var(--teal); }
