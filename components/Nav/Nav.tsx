@@ -5,7 +5,7 @@ const NAV_LINKS = ['About', 'Experience', 'Projects', 'Education', 'Contact']
 export default function Nav() {
   return (
     <nav className={styles.nav}>
-      <div className={styles.logo}>&lt;Ajay /&gt;</div>
+      <div className={styles.logo}>Ajay</div>
       <div className={styles.links}>
         {NAV_LINKS.map(link => (
           <a key={link} href={`#${link.toLowerCase()}`} className={styles.link} data-hoverable>
