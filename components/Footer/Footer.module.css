@@ -1,0 +1,10 @@
+.footer {
+  border-top: 1px solid var(--navy-light);
+  padding: 20px 64px;
+  text-align: center;
+  color: #4a5568;
+  font-size: 11px;
+  font-family: monospace;
+  position: relative;
+  z-index: 1;
+}
