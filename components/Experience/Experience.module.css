@@ -81,3 +81,11 @@
   font-size: 10px;
   top: 4px;
 }
+
+@media (max-width: 768px) {
+  .section { flex-direction: column; }
+  .label { width: auto; padding: 24px 20px 12px; }
+  .content { padding: 0 20px 32px; border-left: none; border-top: 1px solid var(--navy-light); }
+  .item { flex-direction: column; gap: 6px; }
+  .period { width: auto; }
+}

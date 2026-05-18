@@ -60,3 +60,16 @@
 }
 
 .tag::before { content: '▸ '; color: var(--teal); }
+
+@media (max-width: 900px) {
+  .label { width: 160px; padding: 36px 20px 36px 32px; }
+  .content { padding: 36px 32px 36px 24px; }
+}
+
+@media (max-width: 768px) {
+  .section { flex-direction: column; }
+  .label { width: auto; padding: 24px 20px 12px; }
+  .content { padding: 0 20px 32px; border-left: none; border-top: 1px solid var(--navy-light); }
+  .body { flex-direction: column; gap: 24px; }
+  .aside { width: auto; }
+}
