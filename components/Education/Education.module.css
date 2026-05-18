@@ -1,0 +1,81 @@
+.section {
+  display: flex;
+  border-top: 1px solid var(--navy-light);
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.label {
+  width: 220px;
+  flex-shrink: 0;
+  padding: 36px 32px 36px 64px;
+  position: relative;
+  z-index: 2;
+}
+
+.labelText {
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.labelLine {
+  width: 24px;
+  height: 1px;
+  background: var(--teal);
+  margin-top: 8px;
+}
+
+.content {
+  flex: 1;
+  padding: 36px 64px 36px 32px;
+  border-left: 1px solid var(--navy-light);
+  position: relative;
+  z-index: 2;
+}
+
+.body { display: flex; gap: 48px; }
+.left, .right { flex: 1; }
+
+.degree {
+  color: var(--white);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.school {
+  color: var(--teal);
+  font-size: 12px;
+  font-family: monospace;
+  margin-top: 3px;
+}
+
+.spec { color: var(--slate); font-size: 12px; margin-top: 2px; }
+
+.certList { display: flex; flex-direction: column; gap: 7px; }
+
+.cert {
+  color: var(--slate-light);
+  font-size: 13px;
+  padding-left: 16px;
+  position: relative;
+}
+
+.cert::before {
+  content: '▸';
+  color: var(--teal);
+  position: absolute;
+  left: 0;
+  font-size: 10px;
+  top: 3px;
+}
+
+.certOrg {
+  color: var(--teal);
+  font-size: 11px;
+  font-family: monospace;
+}
