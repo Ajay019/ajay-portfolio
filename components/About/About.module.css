@@ -1,0 +1,62 @@
+.section {
+  display: flex;
+  border-top: 1px solid var(--navy-light);
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.label {
+  width: 220px;
+  flex-shrink: 0;
+  padding: 36px 32px 36px 64px;
+  position: relative;
+  z-index: 2;
+}
+
+.labelText {
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.labelLine {
+  width: 24px;
+  height: 1px;
+  background: var(--teal);
+  margin-top: 8px;
+}
+
+.content {
+  flex: 1;
+  padding: 36px 64px 36px 32px;
+  border-left: 1px solid var(--navy-light);
+  position: relative;
+  z-index: 2;
+}
+
+.body { display: flex; gap: 48px; align-items: flex-start; }
+
+.text {
+  flex: 1;
+  color: var(--slate);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.text a { color: var(--teal); text-decoration: none; }
+
+.aside { width: 180px; flex-shrink: 0; }
+
+.tag {
+  color: var(--slate-light);
+  font-family: monospace;
+  font-size: 12px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.tag::before { content: '▸ '; color: var(--teal); }
