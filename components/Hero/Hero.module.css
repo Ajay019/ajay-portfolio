@@ -1,0 +1,126 @@
+/* components/Hero/Hero.module.css */
+.hero {
+  padding: 72px 64px 56px;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 64px;
+}
+
+.text { flex: 1; position: relative; z-index: 2; }
+
+.pre {
+  color: var(--teal);
+  font-family: monospace;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.name {
+  color: var(--white);
+  font-size: 68px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -3px;
+}
+
+.sub {
+  color: var(--slate);
+  font-size: 40px;
+  font-weight: 800;
+  margin-top: 6px;
+  line-height: 1;
+  letter-spacing: -1.5px;
+}
+
+.desc {
+  color: var(--slate);
+  font-size: 14px;
+  max-width: 460px;
+  line-height: 1.8;
+  margin-top: 18px;
+}
+
+.desc span { color: var(--teal); }
+
+.cta {
+  display: inline-block;
+  margin-top: 24px;
+  border: 1px solid var(--teal);
+  color: var(--teal);
+  font-size: 12px;
+  padding: 12px 28px;
+  border-radius: 4px;
+  cursor: none;
+  transition: background 0.2s;
+}
+
+.cta:hover { background: rgba(100, 255, 218, 0.08); }
+
+.avatarWrap {
+  flex-shrink: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.avatarRing {
+  position: absolute;
+  top: -12px; left: -12px; right: -12px; bottom: -12px;
+  border-radius: 50%;
+  border: 1px dashed rgba(100, 255, 218, 0.15);
+  animation: spin 20s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.avatar {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 2px solid rgba(100, 255, 218, 0.4);
+  box-shadow: 0 0 0 8px rgba(100, 255, 218, 0.05), 0 0 40px rgba(100, 255, 218, 0.08);
+  overflow: hidden;
+  position: relative;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  cursor: none;
+}
+
+.avatar:hover {
+  border-color: rgba(100, 255, 218, 0.85);
+  box-shadow: 0 0 0 12px rgba(100, 255, 218, 0.08), 0 0 48px rgba(100, 255, 218, 0.15);
+}
+
+.avatarInner {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #112240 0%, #0d2137 50%, #112240 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.silhouette {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(100, 255, 218, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.silhouette svg { opacity: 0.5; }
+
+.avatarLabel {
+  color: var(--slate);
+  font-size: 10px;
+  font-family: monospace;
+  letter-spacing: 1px;
+}
